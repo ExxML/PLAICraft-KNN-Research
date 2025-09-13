@@ -1,7 +1,7 @@
 # PLAICraft: Age Groups Likely To Contribute More to Data (R, K-NN Regression)
 ### Members: Victor T., Jack G., Andy W., Danny Z.
 
-***Main question***: What is the age group of players that are likely to contribute the most to the datasets?
+***Research question***: Which age group of players contributes most to server activity?
 
 This project explores how player age relates to engagement in video games, using real-world datasets from the **Pacific Laboratory for Artificial Intelligence (PLAI)** at the University of British Columbia (UBC). Specifically, it aims to identify which **age group of players** is more likely to contribute a larger volume of data—measured by **total playtime**—to support ongoing AI research in gaming environments for PLAICraft Research Team.
 
